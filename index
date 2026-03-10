@@ -1,5 +1,10 @@
-<section>
-    <div>
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top">
+  </head>
+  <body>
+        <div>
         <ul>
             <li><a href=""><img src="https://www.senganen.jp/wp-content/uploads/2026/01/DSC08057.jpeg"></a></li>
             <li><a></a></li>
@@ -13,4 +18,5 @@
     <div>
         
     </div>
-</section>
+  </body>
+</html>
